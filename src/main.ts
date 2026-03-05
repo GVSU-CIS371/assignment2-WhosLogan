@@ -79,6 +79,9 @@ function setupSyrupListeners(): void {
         radio.addEventListener("change", () => {
             applySyrup(radio as HTMLInputElement);
         });
+
+        if ((radio as HTMLInputElement).checked)
+            applySyrup(radio as HTMLInputElement);
     });
 }
 
@@ -91,6 +94,9 @@ function setupCreamListeners(): void {
         radio.addEventListener("change", () => {
             applyCream(radio as HTMLInputElement);
         });
+
+        if ((radio as HTMLInputElement).checked)
+            applyCream(radio as HTMLInputElement);
     });
 }
 
@@ -103,6 +109,9 @@ function setupTemperatureListeners(): void {
         radio.addEventListener("change", () => {
             applyTemperature(radio as HTMLInputElement);
         });
+
+        if ((radio as HTMLInputElement).checked)
+            applyTemperature(radio as HTMLInputElement);
     });
 }
 
@@ -115,6 +124,9 @@ function setupBaseListeners(): void {
         radio.addEventListener("change", () => {
             applyBase(radio as HTMLInputElement);
         });
+
+        if ((radio as HTMLInputElement).checked)
+            applyBase(radio as HTMLInputElement);
     });
 }
 
