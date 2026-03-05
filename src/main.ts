@@ -66,29 +66,56 @@ function applyCream(input: HTMLInputElement): void {
 }
 
 function applySyrup(input: HTMLInputElement): void {
-    // TODO: implement this function
+    const color = syrups[input.value];
+    const syrupLayer = document.querySelector('.syrup') as HTMLElement;
+
+    syrupLayer.style.setProperty('--syrup-color', color);
 }
 
 function setupSyrupListeners(): void {
-    // TODO: implement this function
+    const radios = document.querySelectorAll('input[name="syrup"]');
+
+    radios.forEach(radio => {
+        radio.addEventListener("change", () => {
+            applySyrup(radio as HTMLInputElement);
+        });
+    });
 }
 
 setupSyrupListeners();
 
 function setupCreamListeners(): void {
-    // TODO: implement this function
+    const radios = document.querySelectorAll('input[name="cream"]');
+
+    radios.forEach(radio => {
+        radio.addEventListener("change", () => {
+            applyCream(radio as HTMLInputElement);
+        });
+    });
 }
 
 setupCreamListeners();
 
 function setupTemperatureListeners(): void {
-    // TODO: implement this function
+    const radios = document.querySelectorAll('input[name="temperature"]');
+
+    radios.forEach(radio => {
+        radio.addEventListener("change", () => {
+            applyTemperature(radio as HTMLInputElement);
+        });
+    });
 }
 
 setupTemperatureListeners();
 
 function setupBaseListeners(): void {
-    // TODO: implement this function
+    const radios = document.querySelectorAll('input[name="base"]');
+
+    radios.forEach(radio => {
+        radio.addEventListener("change", () => {
+            applyBase(radio as HTMLInputElement);
+        });
+    });
 }
 
 setupBaseListeners();
